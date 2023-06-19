@@ -10,3 +10,8 @@ Rigida: Não deixa que o usuário ultrapasse o tamanho do arquivo definido pelo 
 Suave: Deixa que o usuário ultrapasse o tamanho, mas faz o monitoramento do mesmo.
 
 ![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-19_201757875.png?raw=true)
+
+O serviço também pode usar um sistema de triagem de arquivos para monitorar ou restringir o compartilhamento de um certo tipo de arquivo.
+- Exemplo: Bloquear qualquer arquivo de imagem
+
+![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-19_202409892.png?raw=true)
