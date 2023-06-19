@@ -15,3 +15,7 @@ Página teste do Web Server
 Exemplo de serviço - Logs de erro em páginas da web
 
 ![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-19_190555875.png?raw=true)
+
+Localhost com a função pesquisas de diretório habilitada
+
+![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-19_193000604.png?raw=true)
