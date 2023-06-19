@@ -10,4 +10,8 @@ Página inicial de gerenciamento dos serviços do Web Server
 
 Página teste do Web Server
 
-![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-19_190104296.png?raw=true)
+![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-19_190104296.png?raw=true)[
+
+Exemplo de serviço - Logs de erro
+
+![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-19_190555875.png?raw=true)
