@@ -3,3 +3,10 @@ Estes serviços fornecem tecnologias que ajudam a gerenciar servidores de arquiv
 - Instalação dos serviços
 
 ![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-19_200050944.png?raw=true)
+
+- Exemplo: cotas para limitar tamanhos de arquivos
+- Tipo de cota:
+Rigida: Não deixa que o usuário ultrapasse o tamanho do arquivo definido pelo administrador.
+Suave: Deixa que o usuário ultrapasse o tamanho, mas faz o monitoramento do mesmo.
+
+![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-19_201757875.png?raw=true)
