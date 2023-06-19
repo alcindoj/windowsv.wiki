@@ -7,3 +7,7 @@ Abaixo, a tela de seleção dos serviços de função a serem instalados no Web 
 Página inicial de gerenciamento dos serviços do Web Server
 
 ![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-19_185218242.png?raw=true)
+
+Página teste do Web Server
+
+![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-19_190104296.png?raw=true)
