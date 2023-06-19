@@ -15,3 +15,7 @@ O serviço também pode usar um sistema de triagem de arquivos para monitorar ou
 - Exemplo: Bloquear qualquer arquivo de imagem
 
 ![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-19_202409892.png?raw=true)
+
+Existe também a opção de criar uma pasta compartilhável dentro do Windows Server com permissões diferentes para cada tipo de usuário.
+
+![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-19_204654671.png?raw=true)
