@@ -12,6 +12,6 @@ Página teste do Web Server
 
 ![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-19_190104296.png?raw=true)[
 
-Exemplo de serviço - Logs de erro
+Exemplo de serviço - Logs de erro em páginas da web
 
 ![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-19_190555875.png?raw=true)
