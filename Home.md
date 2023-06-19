@@ -5,4 +5,4 @@ O Windows Server disponibiliza ferramentas e sistemas para servidores. Com o pro
 
 TELA INICIAL DO WINDOWS SERVER (JÁ INSTALADO E LOGADO)
 
-![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-19_125824873.png?raw=true)
+
