@@ -3,3 +3,7 @@ Agora começaremos a adicionar os recursos e funções ao Windows Server. O prim
 Abaixo, a tela de seleção dos serviços de função a serem instalados no Web Server
 
 ![](https://github.com/alcindoj/windowsv/blob/main/WS05.png?raw=true)
+
+Página inicial de gerenciamento dos serviços do Web Server
+
+![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-19_185218242.png?raw=true)
