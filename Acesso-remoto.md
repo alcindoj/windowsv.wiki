@@ -5,6 +5,8 @@ Os serviços de acesso à area de trabalho remota permitem usuarios a acessar á
 
 ![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-20_150842995.png?raw=true)
 
-- Após mais alguns passos, a licença é liberada para o serviço de acesso remoto
+- Após mais alguns passos, a licença é liberada para o serviço de acesso remoto.
 
 ![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-20_152556749.png?raw=true)
+
+Infelizmente, mesmo após a liberação da licensa, não apareceu a ferramenta de gerenciamento de licenças.
