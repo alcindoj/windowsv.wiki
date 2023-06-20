@@ -3,3 +3,4 @@ Os serviços de acesso à area de trabalho remota permitem usuarios a acessar á
 - Depois de instalado o serviço de acesso remoto, é necessária a ativação do licenciamento de acesso à área de trabalho remota, já fornecido pelo Windows Server
 
 
+![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-20_150842995.png?raw=true)
