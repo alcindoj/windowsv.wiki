@@ -7,3 +7,9 @@ O Active Directory armazena informações sobre objetos na rede e torna essas in
 - Antes do término da configuração dos serviços, o Windows Server faz várias verificações nos pré-requisitos do sistema e, logo em seguida, dá vários alertas sobre o funcionamento dos controladores de domínio e seus padrões.
 
 ![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-20_162437102.png?raw=true)
+
+- Depois das muitas mudanças feitas com a instalação do AD DS, houve mudanças até mesmo na tela de login do servidor.
+- Tela da Central Administrativa do Active Directory (Depois das ultimas atualizações)
+
+![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-20_170226095.png?raw=true)
+
