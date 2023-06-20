@@ -8,6 +8,6 @@ O windows faz um alerta para a ausência de um IP estático, porém o mesmo já 
 
 ![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-19_213524349.png?raw=true)
 
-- DHCP finalizado
+- DHCP finalizado e funcionando
 
 ![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-19_215650563.png?raw=true)
