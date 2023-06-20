@@ -6,4 +6,4 @@ O Active Directory armazena informações sobre objetos na rede e torna essas in
 
 - Antes do término da configuração dos serviços, o Windows Server faz várias verificações nos pré-requisitos do sistema e, logo em seguida, dá vários alertas sobre o funcionamento dos controladores de domínio e seus padrões.
 
-https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-20_162437102.png?raw=true
+![](https://github.com/alcindoj/windowsv/blob/main/imagem_2023-06-20_162437102.png?raw=true)
